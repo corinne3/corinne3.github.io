@@ -11,7 +11,7 @@ permalink: /tooling/
 The tools I have used, grouped by what they are for, with the projects where they appear.
 My rule ([TransfIA ADR-002](https://github.com/corinne3/transfia)): **code the core mechanism by hand first, then add the library next to it to compare.** So several pages show both a hand-written version and the framework version.
 
-*Optional adapter* = integrated as an alternative to my own implementation, switchable by configuration.
+*Optional adapter* = written into the code as a switchable alternative to my own implementation. The results reported on the project pages come from my own implementation.
 
 | Class | What it is for | Tools I used | Where |
 | --- | --- | --- | --- |
