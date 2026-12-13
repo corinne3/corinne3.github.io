@@ -7,6 +7,7 @@ team: 4 people
 award: Jury Prize, Hack1robo 2026
 role: AI developer. Live tests on real devices, the second hardware setup (Windows PC without GPU + Android), technical documentation, English version.
 repo: https://github.com/corinne3/VisionAId-en
+linkedin: https://lnkd.in/p/eWbWmyVk
 arch: [deterministic, edge, ml, eval, local]
 patterns: [Computer vision, Edge / on-device, Real-time pipeline, No LLM in the loop]
 stack: [Python, YOLOE, DINOv2, Depth Anything V2, D* Lite, Whisper, WebSocket, HTTPS, Android, iPhone]

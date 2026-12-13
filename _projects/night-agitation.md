@@ -5,6 +5,7 @@ context: 'Hackathon follow-up · Hackathon IA en Santé, Toulouse, challenge 1 (
 date: 2026-12-06
 team: Hackathon team of 6 ("Guardian 60 GHz"); this repository is my own follow-up
 repo: https://github.com/corinne3/night-agitation
+linkedin: https://lnkd.in/p/eie2tumD
 arch: [grounded, edge, ml, human, local]
 patterns: [Edge / on-device, Sensor fusion, Classic ML & statistics, Small local LLM, Human in the loop]
 stack: [Python, SPC (EWMA, CUSUM), PointNet, PyTorch CPU, gradient boosting, Ollama, Vosk, phyphox, Streamlit]

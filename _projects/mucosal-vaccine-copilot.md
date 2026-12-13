@@ -5,6 +5,7 @@ context: 'Personal project · learning project on a Da Vinci HackLab 2026 track'
 date: 2026-10-04
 team: Solo
 repo: https://github.com/corinne3/mucosal-vaccine-copilot
+linkedin: https://lnkd.in/p/eTnfQMSz
 arch: [agents, rag, grounded, deterministic, eval, local]
 patterns: [Rule engine, Grounded generation, RAG / GraphRAG, Agent + tools, Evaluation harness, MCP server, Local-first (CPU)]
 stack: [Python, Pydantic, BM25, embeddings, RRF, Ollama, Qwen 2.5, Qwen2.5-VL, nomic-embed-text, MCP, Streamlit, Docker, GitHub Actions]

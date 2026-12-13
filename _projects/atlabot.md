@@ -6,6 +6,7 @@ date: 2026-10-18
 team: Team of 8; this repository is my local version
 role: Diagnosed and fixed the team agent's context overflow with a new MCP tool; built a fully local CPU version comparing a direct REST client with MCP.
 repo: https://github.com/corinne3/atlabot-local
+linkedin: https://lnkd.in/p/ekK4CU8m
 arch: [agents, grounded, local]
 patterns: [Agent + tools, MCP server, Grounded generation, Small local LLM]
 stack: [Python, MCP, api-mcp-server (Go), FastAPI, Albert API, Vue, Streamlit, Ollama, Qwen 2.5 3B, ATLASea API, WoRMS API]

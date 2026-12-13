@@ -5,6 +5,7 @@ context: 'Hackathon + rewrite · Hackathon IA for Impact (La Mêlée, Toulouse),
 date: 2026-10-10
 team: Hackathon team; this repository is my rewrite
 repo: https://github.com/corinne3/crisis-copilot
+linkedin: https://lnkd.in/p/ex2vDuzB
 arch: [grounded, deterministic, ml, eval, human, local]
 patterns: [Optimisation core, Small local LLM, Grounded generation, Human in the loop, Simulation]
 stack: [Python, scikit-learn, SciPy (Hungarian), Ollama, Phi-4-mini, Streamlit, pandas, Parquet, pytest]

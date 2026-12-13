@@ -5,6 +5,7 @@ context: Hackathon · SAED – Tech'Élevage AI Challenge 2026, challenge 1
 date: 2026-11-09
 team: Team challenge; this tool is my contribution
 repo: https://github.com/corinne3/sourcia
+linkedin: https://lnkd.in/p/exKXvAmN
 arch: [rag, grounded, eval, human, local]
 patterns: [RAG / GraphRAG, Grounded generation, Document AI, Human in the loop, Local-first (CPU), MCP server]
 stack: [Python, Ollama, Qwen 2.5, Gemini Flash-Lite, LiteLLM, multilingual-e5, BM25, reranker, MCP, Moodle GIFT, NotebookLM]

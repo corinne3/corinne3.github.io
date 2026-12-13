@@ -5,6 +5,7 @@ context: Personal research project
 date: 2026-11-17
 team: Solo
 repo: https://github.com/corinne3/llm-moral-compass
+linkedin: https://lnkd.in/p/evpFjf8G
 arch: [ml, eval, local]
 patterns: [LLM evaluation & interpretability, Classic ML & statistics, Local-first (CPU)]
 stack: [Python, Qwen 2.5 (0.5B–7B), SmolLM2, PyTorch, transformers, 4-bit quantization, Colab T4, bootstrap, PCA, linear probes, activation steering]

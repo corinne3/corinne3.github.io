@@ -7,6 +7,7 @@ team: Team project
 role: AI design and development.
 award: Participants' Choice Award, Aclimakathon 2026
 repo: https://github.com/corinne3/quartier-flex-en
+linkedin: https://lnkd.in/p/e8uQAfgu
 arch: [agents, deterministic, ml, eval, local]
 patterns: [Optimisation core, Agent + tools, Classic ML & statistics, AI energy measurement]
 stack: [Python, pandas, NumPy, scikit-learn, SciPy (HiGHS), Pydantic, Ollama, Qwen 2.5, Streamlit, matplotlib]

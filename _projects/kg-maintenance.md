@@ -5,6 +5,7 @@ context: Personal project
 date: 2026-11-07
 team: Solo
 repo: https://github.com/corinne3/kg-maintenance
+linkedin: https://lnkd.in/p/eG7uJrct
 demo: https://corinne3.github.io/kg-maintenance/
 arch: [agents, rag, grounded, eval, local]
 patterns: [Knowledge graph, RAG / GraphRAG, Agent + tools, Access control, Local-first (CPU)]
