@@ -13,7 +13,8 @@ layout: default
     <div><dt>Links</dt><dd>
       {% if page.repo %}<a href="{{ page.repo }}">Repository</a>{% endif %}
       {% if page.demo %} · <a href="{{ page.demo }}">Demo</a>{% endif %}
-      {% unless page.repo or page.demo %}Private{% endunless %}
+      {% if page.linkedin %} · <a href="{{ page.linkedin }}">LinkedIn post</a>{% endif %}
+      {% unless page.repo or page.demo or page.linkedin %}Private{% endunless %}
     </dd></div>
   </dl>
   {% if page.role %}<p class="role-line"><strong>My part:</strong> {{ page.role }}</p>{% endif %}
