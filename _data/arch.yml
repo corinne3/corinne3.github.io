@@ -1,0 +1,40 @@
+- key: agents
+  short: Agents
+  name: Agents and multi-agent workflows
+  desc: LLM agents with tools, planning or a chain of specialised agents.
+- key: rag
+  short: RAG
+  name: RAG and GraphRAG
+  desc: Retrieval over documents or a knowledge graph, often hybrid (BM25 + embeddings) and routed.
+- key: grounded
+  short: Grounded
+  name: Grounded generation, checked in code
+  desc: LLM output verified by code against its source (quotes, numbers, closed lists, schemas) before anyone sees it.
+- key: deterministic
+  short: Deterministic core
+  name: Deterministic core, AI at the edges
+  desc: The decision is made by rules, optimisation or parsing; AI is used only where they fall short.
+- key: edge
+  short: Edge
+  name: Edge and on-device
+  desc: Inference close to the sensor, with tight hardware and latency budgets.
+- key: ml
+  short: ML & stats
+  name: Classic ML, statistics and vision
+  desc: Gradient boosting, SPC, conformal prediction, probes, computer vision.
+- key: eval
+  short: Eval
+  name: Evaluation and measurement
+  desc: Baselines, benchmarks, confidence intervals, cost and energy measured.
+- key: human
+  short: Human loop
+  name: Human in the loop
+  desc: A person approves, overrides or receives what the system cannot decide.
+- key: local
+  short: Local / sovereign
+  name: Local-first and sovereign
+  desc: Runs on a CPU laptop or on-premise with open-weight models; cloud only by configuration.
+- key: data
+  short: Data platform
+  name: Data platforms and pipelines
+  desc: Lakehouse, APIs, databases and automation around the models.

@@ -1,0 +1,35 @@
+---
+layout: default
+---
+<article class="project">
+  <p class="back"><a href="{{ '/' | relative_url }}">← All projects</a> · <a href="{{ '/architectures/' | relative_url }}">Architecture map</a></p>
+  {% if page.award %}<p class="award">🏆 {{ page.award }}</p>{% endif %}
+  <h1>{{ page.title }}</h1>
+  <p class="tagline">{{ page.tagline }}</p>
+  <dl class="facts">
+    <div><dt>Context</dt><dd>{{ page.context }}</dd></div>
+    <div><dt>Date</dt><dd>{{ page.date | date: "%B %Y" }}</dd></div>
+    <div><dt>Team</dt><dd>{{ page.team }}</dd></div>
+    <div><dt>Links</dt><dd>
+      {% if page.repo %}<a href="{{ page.repo }}">Repository</a>{% endif %}
+      {% if page.demo %} · <a href="{{ page.demo }}">Demo</a>{% endif %}
+      {% unless page.repo or page.demo %}Private{% endunless %}
+    </dd></div>
+  </dl>
+  {% if page.role %}<p class="role-line"><strong>My part:</strong> {{ page.role }}</p>{% endif %}
+  <ul class="tags patterns">{% for t in page.patterns %}<li>{{ t }}</li>{% endfor %}</ul>
+  {% if page.glance %}
+  <section class="glance">
+    <h2>At a glance</h2>
+    <dl>
+    {% for g in page.glance %}<dt>{{ g.k }}</dt><dd>{{ g.v | markdownify | remove: '<p>' | remove: '</p>' }}</dd>
+    {% endfor %}
+    </dl>
+  </section>
+  {% endif %}
+  {{ content }}
+  {% if page.stack %}
+  <h2>Stack keywords</h2>
+  <ul class="tags">{% for t in page.stack %}<li>{{ t }}</li>{% endfor %}</ul>
+  {% endif %}
+</article>

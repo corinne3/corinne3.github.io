@@ -1,0 +1,17 @@
+title: Corinne Bergès
+description: AI architecture portfolio. One page per project, with the architecture, the trade-offs and the results.
+github_username: corinne3
+url: https://corinne3.github.io
+markdown: kramdown
+kramdown:
+  input: GFM
+  syntax_highlighter_opts:
+    disable: true
+collections:
+  projects:
+    output: true
+    permalink: /projects/:name/
+defaults:
+  - scope: { path: "", type: projects }
+    values: { layout: project }
+exclude: [README.md]
