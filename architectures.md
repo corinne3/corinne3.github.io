@@ -14,7 +14,7 @@ All projects at a glance, classified by architecture pattern. A tick means the p
 
 Across very different domains, the same design choices come back:
 
-1. **Deterministic first, AI where rules fall short.** The railway pipeline uses AI in 1 layer out of 6; Crisis Copilot's decision core has no AI; VisionAId has no LLM in the loop.
+1. **Deterministic first, AI where rules fall short.** The railway pipeline uses AI in 1 layer out of 6; Crisis Copilot's decision core has no AI; VisionAId has no LLM in the loop; in Veillance, ML perceives and a rules engine decides.
 2. **LLM output is checked by code, not trusted.** Number guard (Crisis Copilot), verbatim-quote verification (Mucosal, SourcIA), sentence-level verification (TransfIA), raw quotes only (railway), closed lists (Night Agitation).
 3. **Every AI component is compared with a no-AI baseline.** Crisis Copilot, Quartier Flex (optimiser vs LLM agent vs best rule), KG (rules vs LLM vs hybrid routing).
 4. **Cost, latency and energy are measured, not estimated.** €1.45 per chapter (Historia), mWh per decision (Quartier Flex), hardware sized by measurement (railway).
