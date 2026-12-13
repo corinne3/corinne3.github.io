@@ -3,7 +3,7 @@ title: Night Agitation
 tagline: Can an under-mattress sensor feel a night-time get-up coming, minutes before a radar sees it? Fall prevention without a camera.
 context: 'Hackathon follow-up · Hackathon IA en Santé, Toulouse, challenge 1 (night-time falls)'
 date: 2026-12-06
-team: Hackathon team of 6 ("Guardian 60 GHz"); this repository is my own follow-up
+team: Hackathon team of 6 ("Guardian 60 GHz", see Veillance); this repository is my own follow-up
 repo: https://github.com/corinne3/night-agitation
 linkedin: https://lnkd.in/p/eie2tumD
 arch: [grounded, edge, ml, human, local]
@@ -27,7 +27,7 @@ glance:
 ## Context
 
 Hackathon IA en Santé, Toulouse, 3–4 December 2026, challenge 1: preventing night-time falls.
-Our team of six presented *Guardian 60 GHz* (radar + ML + rules), 100 % edge, no camera.
+Our team of six presented *Guardian 60 GHz* (radar + ML + rules), 100 % edge, no camera: see [Veillance]({{ '/projects/veillance/' | relative_url }}).
 This repository is my personal follow-up: what an **under-mattress accelerometer** adds to the radar.
 
 > Research prototype. Not a medical device. Simulated parts are labelled as such everywhere.
