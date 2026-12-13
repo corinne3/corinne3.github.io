@@ -3,7 +3,7 @@ title: Railway Document Coherence
 tagline: Automatic coherence checks across safety-critical railway signalling documents. Deterministic first, vision AI as a last resort, 100 % on-premise.
 context: 'Professional project · private, for the French national railway operator'
 date: 2026-09-16
-team: Architect (me) + 3 developers + business experts
+team: AI technical lead and architect (me), 3 AI developers, business experts
 arch: [rag, grounded, deterministic, eval, human, local]
 patterns: [Layered deterministic pipeline, Document AI, GraphRAG, Grounded generation, Human in the loop, Sovereign / on-premise]
 stack: [Python, PyMuPDF, OpenCV, OCR, open-weight vision LLMs, vLLM, LiteLLM, Outlines, FastAPI, React + Vite, PostgreSQL, Neo4j, Prometheus, Grafana, Docker]
@@ -25,7 +25,7 @@ glance:
 ## Context
 
 A pre-industrialisation project for the French national railway operator, after a one-site proof of concept. I worked on it until September 2026.
-I was the architect and the author of the architecture dossier (arc42-based, a living document revised at every milestone).
+I was the AI technical lead and architect, and the author of the architecture dossier (arc42-based, a living document revised at every milestone).
 
 ## Problem
 

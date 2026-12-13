@@ -4,6 +4,7 @@ tagline: Demand response for a district (connected appliances, second-life EV ba
 context: Hackathon · Aclimakathon 2026, challenge #4
 date: 2026-10-01
 team: Team project
+role: AI design and development.
 award: Participants' Choice Award, Aclimakathon 2026
 repo: https://github.com/corinne3/quartier-flex-en
 arch: [agents, deterministic, ml, eval, local]
