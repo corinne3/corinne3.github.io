@@ -77,7 +77,8 @@ About 40 minutes is fine for a letter sent once a week and written overnight; it
 
 | Decision | Alternative rejected | Why |
 | --- | --- | --- |
-| LangGraph | The v1 loop | A human pause that survives a restart, and a crashed step that restarts alone. |
+| LangGraph | The v1 loop; CrewAI | A fixed, auditable order of steps for content sent to children (CrewAI is built for agents that talk freely). A human pause that survives a restart; a crashed step restarts alone. |
+| No LlamaIndex | LlamaIndex for context | It is built for retrieval over documents; the whole story fits in the prompt. |
 | LangChain for model calls | One SDK per provider | Local and API profiles differ by one config file. |
 | Code checks cap the reviewer | Trust the LLM judge | The 3B reviewer gave 5/5 everywhere to a chapter with four visible faults. |
 | Langfuse Cloud (free tier) | Self-hosted Langfuse | Self-hosting needs about 16 GB; the laptop has 8, mostly used. |
@@ -93,6 +94,6 @@ About 40 minutes is fine for a letter sent once a week and written overnight; it
 ## Key points
 
 - LangGraph for state, loops and human-in-the-loop; LangChain for one model interface with fallbacks; Langfuse for traces and scores.
-- A small model should not judge what code can measure.
+- Test the judge before you trust it: a small model should not judge what code can measure.
 - On a small laptop, memory decides the speed, not the processor.
 - Results stated with their limits: 6 chapters, local profile only.
