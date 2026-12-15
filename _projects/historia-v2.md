@@ -34,8 +34,9 @@ Same prompts, same data contract, same review rubric. Text only.
 ```mermaid
 flowchart LR
     load --> planner --> writer --> adapter --> reviewer
-    reviewer -- "fails, rounds left" --> planner & writer & adapter
-    reviewer -- "passes, or out of rounds" --> human{{"human review<br/>(LangGraph interrupt)"}}
+    reviewer -. "fails: back to the agent at fault" .-> planner
+    reviewer -.-> writer & adapter
+    reviewer -- "passes, or out of rounds" --> human(["human review<br/>(LangGraph interrupt)"])
     human -- revise --> writer
     human -- "approve / reject" --> save
 ```
