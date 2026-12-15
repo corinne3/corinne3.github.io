@@ -47,7 +47,7 @@ flowchart LR
 
 <figure>
   <video controls muted playsinline preload="none" width="540" poster="{{ '/assets/img/historia-v2/poster.png' | relative_url }}" src="{{ '/assets/video/historia-v2.mp4' | relative_url }}"></video>
-  <figcaption>The project in 55 seconds (no sound, captions in the video).</figcaption>
+  <figcaption>The project in 50 seconds (no sound, captions in the video).</figcaption>
 </figure>
 
 ## Tech stack
