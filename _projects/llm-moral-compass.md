@@ -20,6 +20,8 @@ glance:
     v: Up to 3B, models answer the position, not the dilemma. The 7B reads the content, but 8 of 9 preferences change sign between wordings. Emotion steering changes what the model says, not what it decides.
   - k: Weak spot
     v: Stated preferences in a forced choice, in English, one format. Small models.
+  - k: In hindsight
+    v: "Vary language and question format, and test larger models, before generalising."
   - k: Next
     v: Larger models and other languages.
 ---

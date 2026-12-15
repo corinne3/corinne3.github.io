@@ -22,6 +22,8 @@ glance:
     v: The optimiser beats the best rule by +€75/week, rebound ÷ 6.5, no added discomfort, for < 1 mWh of compute. The LLM agent uses ~330× more energy for a slightly worse result.
   - k: Weak spot
     v: Simulated homes. CO₂ gain underestimated (average, not marginal, grid intensity).
+  - k: In hindsight
+    v: "Use marginal grid intensity for CO₂ from the start."
   - k: Next
     v: Real household data; marginal CO₂ intensity.
 ---

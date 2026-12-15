@@ -19,6 +19,8 @@ glance:
     v: Asynchronous tasks with status and logs; one endpoint for the full pipeline; Docker deployment.
   - k: Weak spot
     v: No grounding checks on the generated content.
+  - k: In hindsight
+    v: "Check generated content against its source from day one, as my later projects do."
 ---
 
 ## Context

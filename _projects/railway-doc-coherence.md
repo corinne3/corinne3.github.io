@@ -18,6 +18,8 @@ glance:
     v: ~99 % of labels on the reference tabular set; 100 % on structured CAD exchange files. Rules added without recoding. Vision layer still to be benchmarked.
   - k: Weak spot
     v: Vision on raw CAD drawings is the weakest path (to be measured). Several document types not yet met in the data.
+  - k: In hindsight
+    v: "Benchmark the weakest path, raw CAD drawings, earlier."
 ---
 
 > Professional project. The page is anonymised: no client system names, no people, no internal figures. No code or data is public.

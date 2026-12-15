@@ -19,6 +19,8 @@ glance:
     v: One real chapter = €1.45, 12 min, 35 AI calls, reviewer score 4.12/5 in 1 round.
   - k: Weak spot
     v: Measured on one chapter only. No eval set yet, so the real failure rate is unknown.
+  - k: In hindsight
+    v: "Build an eval set and calibrate the reviewer before measuring on more chapters."
   - k: Next
     v: "Done in Historia v2: LangGraph, Langfuse tracing, fallbacks, an eval set, local models."
 ---
@@ -107,7 +109,7 @@ One real chapter (Léo, chapter 4), text and images, measured end to end:
 
 ## Target architecture for production (proposal, not built)
 
-What I would change to run this for thousands of children:
+What we would change to run this for thousands of children:
 
 - **Jobs, not a loop in a process.** A queue and workers per agent, so images are generated in parallel and a failure retries one step.
 - **A database** for stories, chapters, reviews and approvals, with an audit trail.

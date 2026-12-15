@@ -22,6 +22,8 @@ glance:
     v: Jury Prize. Reference setup ~0.34 s capture → path; CPU-only PC ~2.2 s, so stop-and-go guidance. ~190 fast tests, simulator with 100 runs per scenario.
   - k: Weak spot
     v: Tested with sighted people only. Sound follows the chest, not the head.
+  - k: In hindsight
+    v: "Test with blind and visually impaired users, and follow the head rather than the chest."
   - k: Next
     v: Tests with blind and visually impaired users.
 ---

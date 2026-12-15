@@ -21,6 +21,8 @@ glance:
     v: Naive 3-hop GraphRAG returns 61 % of the graph. Hybrid extraction 15/19 vs dictionary 10, LLM 12. Hybrid agent routing 15/16 correct in 0.9 s.
   - k: Weak spot
     v: No global synthesis (community summaries) and no incremental updates at scale. Reference annotations made by an LLM, not an expert.
+  - k: In hindsight
+    v: "Have an expert annotate the reference set, and freeze the routing rules before looking at test questions."
   - k: Next
     v: Community summaries; incremental updates.
 ---

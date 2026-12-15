@@ -20,6 +20,8 @@ glance:
     v: 100 simulated crises. −11 % customer-hours vs first-come baseline, p90 wait of sensitive customers halved (13.5 h → 6.6 h), 0 shift-rule violations.
   - k: Weak spot
     v: Synthetic data, straight-line travel, nominal repair durations. Learning loop shown with a simulated manager.
+  - k: In hindsight
+    v: "Use real road travel times and add the safety margin for uncertain repairs earlier."
   - k: Next
     v: Real network topology and road data, weather-based forecast at D-1, real field messages and manager decisions.
 ---

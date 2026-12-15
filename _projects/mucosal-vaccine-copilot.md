@@ -20,6 +20,8 @@ glance:
     v: 199 tests; 8 gating eval metrics that fail CI; BM25-only fallback recall@5 0.86 on the gold set. Real case — 6 consortia, 38 measurement contexts checked pairwise.
   - k: Weak spot
     v: 7 citable studies, 17 gold queries. Author is not an immunologist — domain questions surfaced, not answered.
+  - k: In hindsight
+    v: "Involve an immunologist early, and grow the gold set beyond 17 queries."
   - k: Next
     v: 90-day validation roadmap with domain experts (in the repo).
 ---

@@ -20,6 +20,8 @@ glance:
     v: "On 2 people never seen in training (public mm-ADL dataset): 90.7 % frame accuracy, 121/121 falls detected, 0 lying frame taken for a fall. 1.45 MB model, about 8 ms per frame on CPU."
   - k: Weak spot
     v: Trained and tested on a public dataset, not on hospital beds. 30 fictitious patients. Not clinically validated.
+  - k: In hindsight
+    v: "Test on a real hospital bed, with a duvet and bed rails, as early as possible."
   - k: Next
     v: My follow-up, Night Agitation, adds an under-mattress sensor to warn minutes earlier.
 ---
@@ -71,14 +73,20 @@ Measured on the public mm-ADL radar dataset (TI IWR6843, 11 people), testing on 
 
 An end-to-end script replays 9 scenarios (2 of them real radar recordings) through the engine and the API. All pass: no alert when a patient turns in bed or a carer visits, an alert on every fall.
 
-## Trade-offs and limits
+## Trade-offs
 
-- **Rules over a model for the decision.** Easy to audit, no hallucination in the room. The cost: every new case is a new rule.
-- **Pre-recorded voices over speech synthesis.** Zero latency, works offline, a human voice. The cost: only 6 messages per language.
-- **Fixed bed calibration.** Five numbers set once at install make the features robust. The cost: a moved bed needs a new calibration.
+| Decision | Alternative rejected | Why |
+| --- | --- | --- |
+| A rules engine decides | A model decides | Easy to audit, no hallucination in the room. The cost: every new case is a new rule. |
+| Pre-recorded voices | Speech synthesis | Zero latency, works offline, a human voice. The cost: only 6 messages per language. |
+| Fixed bed calibration (5 numbers at install) | No room-specific calibration | Makes the features robust. The cost: a moved bed needs a new calibration. |
+
+## Limits
+
 - **Not real hospital data.** The radar data come from a public dataset; the patients are fictitious. Accuracy on a real hospital bed, with a duvet and bed rails, is unknown.
+- Not clinically validated.
 
-## What I take from it
+## Key points
 
 - In health, the decision layer must be deterministic and auditable. ML perceives, rules decide.
 - Fewer false alarms matters as much as detection: carers switch off a noisy alarm.

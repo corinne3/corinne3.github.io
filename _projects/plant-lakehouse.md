@@ -19,6 +19,8 @@ glance:
     v: Four planted problems found without being told where to look. Largest gain is a setpoint — ~30 t and ~€52k of material over 16 weeks. Scrap model test R² 0.91.
   - k: Weak spot
     v: Fictional plant, synthetic data (fixed seed).
+  - k: In hindsight
+    v: "Try the pipeline on real plant data: synthetic data with planted effects only proves the plumbing."
   - k: Next
     v: Same pipeline on real plant data.
 ---

@@ -20,6 +20,8 @@ glance:
     v: Two NIST documents processed; sample output with 31 extracted rules.
   - k: Weak spot
     v: Keyword-based detection of normative sentences; section references not extracted.
+  - k: In hindsight
+    v: "Extract section references, and detect normative sentences with more than keywords."
 ---
 
 ## Context

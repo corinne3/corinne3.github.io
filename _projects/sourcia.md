@@ -20,6 +20,8 @@ glance:
     v: Search recall on test requests — titles 0.88, hybrid 1.00 (4 requests only). Real documents — 6/6 PDFs downloaded, 0.08 s per fact sheet.
   - k: Weak spot
     v: Small evaluation. The word-level check rejected many correct paraphrases from Gemini, which needed a meaning check.
+  - k: In hindsight
+    v: "Use a meaning-level check from the start: the word-level check rejected correct paraphrases."
   - k: Next
     v: Calibrate the selection score weights; evaluate against references provided by the trainers.
 ---

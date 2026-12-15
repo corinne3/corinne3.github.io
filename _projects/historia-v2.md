@@ -19,6 +19,8 @@ glance:
     v: "6 local chapters: 0 crash, about 40 min and €0 per chapter. On the first 5, the 3B reviewer passed 80 %; none reached the target length."
   - k: Weak spot
     v: 6 chapters of one hero. The API profile and the same-judge comparison were not run.
+  - k: In hindsight
+    v: "Run the API profile and the same-judge comparison before drawing conclusions."
   - k: Next
     v: Run the API profile on the same 24 requests, re-score all chapters with one judge.
 ---

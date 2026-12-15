@@ -20,6 +20,8 @@ glance:
     v: Real session — alert 154 s before getting up, 0 false alert in 5 min of calm. PointNet posture 83.6 ± 2.2 % on unseen people vs 76.3 % for hand-made features.
   - k: Weak spot
     v: One person, a sofa, acted restlessness. Several parts simulated. Not clinically validated.
+  - k: In hindsight
+    v: "Record real nights, with several people, before simulating the missing parts."
   - k: Next
     v: Replace the simulated parts (posture, second person, learned habits, radar tracking) with real recordings, on more people.
 ---

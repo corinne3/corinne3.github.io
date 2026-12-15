@@ -18,6 +18,8 @@ glance:
     v: Predict the additional delay at arrival (not vs schedule), with weather and weather alerts as features.
   - k: Weak spot
     v: Prediction service still in development at the end of the hackathon; no published metrics.
+  - k: In hindsight
+    v: "Fix a metric and a baseline early, so the model has results to show at the end."
 ---
 
 ## Context

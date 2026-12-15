@@ -21,6 +21,8 @@ glance:
     v: Context overflow fixed — 144,524 tokens (limit 128,000) down to 6 records with get_assembly_by_phylum. No more invented taxonomy on empty responses.
   - k: Weak spot
     v: Hackathon prototype, no tests or evaluation set; only two tools in the local version.
+  - k: In hindsight
+    v: "Write a small evaluation set and a few tests during the hackathon, not after."
 ---
 
 ## Context
@@ -58,7 +60,7 @@ flowchart TD
 
 ## Results
 
-**Too much data (team version).** "How many species have been sequenced in Finistère?" The agent called `get_assembly()`, which returned the whole database: 144,524 tokens for a 128,000-token window. I found a filtered endpoint in the Swagger and exposed it as a new MCP tool, `get_assembly_by_phylum`: Arthropoda returned 6 records, and the answer was correct.
+**Too much data (team version).** "How many species have been sequenced in Finistère?" The agent called `get_assembly()`, which returned the whole database: 144,524 tokens for a 128,000-token window. We found a filtered endpoint in the Swagger and exposed it as a new MCP tool, `get_assembly_by_phylum`: Arthropoda returned 6 records, and the answer was correct.
 
 **No data at all (local version).** A species name with a space was mis-encoded on the MCP path; WoRMS returned HTTP 204; the 3B model invented taxonomy (the European lobster as a reptile) and "translated" technical keys (AphiaID → "Nom Saisonnier"). Fixed in code: no LLM call on empty results, flattened `key: value` input, locked technical keys.
 

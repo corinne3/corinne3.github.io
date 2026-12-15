@@ -19,6 +19,8 @@ glance:
     v: macro-F1 0.86 [0.70–0.94]; 0 % high-risk patients missed in every group; 94 % of notes decidable without review; 0 % risk change on gender swap.
   - k: Weak spot
     v: Synthetic, homogeneous notes, so scores are likely optimistic. Confidence intervals overlap with the TF-IDF baseline.
+  - k: In hindsight
+    v: "Get more varied notes before fine-tuning: on homogeneous synthetic data, the TF-IDF baseline was not clearly beaten."
   - k: Next
     v: Test on more varied notes than the synthetic set, since homogeneous data makes the scores optimistic.
 ---

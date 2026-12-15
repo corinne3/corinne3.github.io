@@ -20,6 +20,8 @@ glance:
     v: 0 hallucinations on out-of-corpus questions for all 3 models. Faithfulness 1.00 (Qwen 1.5B local) vs 0.96 (Gemini Flash-Lite). The 3B model completed 3/3 agent tasks, the 1.5B 0/3.
   - k: Weak spot
     v: Small samples (10–17 questions) — trends, not statistical proof.
+  - k: In hindsight
+    v: "Use a meaning-level verifier from the start, and build larger evaluation sets."
   - k: Next
     v: Larger evaluation set; re-tune the word-level verifier for paraphrasing models.
 ---
