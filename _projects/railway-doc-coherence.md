@@ -4,8 +4,8 @@ tagline: Automatic coherence checks across safety-critical railway signalling do
 context: 'Professional project · private, for the French national railway operator'
 date: 2026-09-16
 team: AI technical lead and architect (me), 3 AI developers, business experts
-arch: [rag, grounded, deterministic, eval, human, local]
-patterns: [Layered deterministic pipeline, Document AI, GraphRAG, Grounded generation, Human in the loop, Sovereign / on-premise]
+arch: [rag, kg, graphrag, grounded, deterministic, eval, human, local]
+patterns: [Layered deterministic pipeline, Document AI, Knowledge graph, GraphRAG, Grounded generation, Human in the loop, Sovereign / on-premise]
 stack: [Python, PyMuPDF, OpenCV, OCR, open-weight vision LLMs, vLLM, LiteLLM, Outlines, FastAPI, React + Vite, PostgreSQL, Neo4j, Prometheus, Grafana, Docker]
 glance:
   - k: Problem

@@ -6,8 +6,8 @@ date: 2026-10-31
 team: Solo
 repo: https://github.com/corinne3/transfia
 linkedin: https://lnkd.in/p/e_sbkWZJ
-arch: [agents, rag, grounded, eval, local]
-patterns: [RAG / GraphRAG, Grounded generation, Agent + tools, Multi-agent workflow, Fine-tuning, Evaluation harness, Local-first (CPU)]
+arch: [agents, rag, kg, graphrag, grounded, eval, local]
+patterns: [Hybrid RAG, Knowledge graph, GraphRAG, Grounded generation, Agent + tools, Multi-agent workflow, Fine-tuning, Evaluation harness, Local-first (CPU)]
 stack: [Python, Ollama, Qwen 2.5, Gemini Flash-Lite, LiteLLM, BM25, embeddings, cross-encoder, GraphRAG, MCP, QLoRA, GGUF, OpenTelemetry, React, pytest]
 glance:
   - k: Problem

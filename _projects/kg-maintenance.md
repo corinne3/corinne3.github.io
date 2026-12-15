@@ -7,8 +7,8 @@ team: Solo
 repo: https://github.com/corinne3/kg-maintenance
 linkedin: https://lnkd.in/p/eG7uJrct
 demo: https://corinne3.github.io/kg-maintenance/
-arch: [agents, rag, grounded, eval, local]
-patterns: [Knowledge graph, RAG / GraphRAG, Agent + tools, Access control, Local-first (CPU)]
+arch: [agents, rag, kg, graphrag, grounded, eval, local]
+patterns: [Knowledge graph, GraphRAG, Agent + tools, Access control, Local-first (CPU)]
 stack: [Python, pandas, NetworkX, rdflib, SPARQL, Cypher, Neo4j / FalkorDB export, Ollama, Llama 3.2 3B, Streamlit]
 glance:
   - k: Problem

@@ -4,8 +4,16 @@
   desc: LLM agents with tools, planning or a chain of specialised agents.
 - key: rag
   short: RAG
-  name: RAG and GraphRAG
-  desc: Retrieval over documents or a knowledge graph, often hybrid (BM25 + embeddings) and routed.
+  name: RAG (retrieval-augmented generation)
+  desc: Retrieve passages by keywords and meaning (BM25, embeddings, often fused), then answer from them.
+- key: kg
+  short: Knowledge graph
+  name: Knowledge graph
+  desc: Entities and relations built from data or text, then queried (NetworkX, RDF / SPARQL, Neo4j).
+- key: graphrag
+  short: GraphRAG
+  name: GraphRAG
+  desc: The graph feeds the LLM's answer, by local traversal, community summaries or routing between graph and text retrieval.
 - key: grounded
   short: Grounded
   name: Grounded generation, checked in code

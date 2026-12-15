@@ -6,7 +6,7 @@ date: 2026-11-29
 team: Solo
 repo: https://github.com/corinne3/deescalation-ai
 arch: [agents, rag, ml, eval, human, local]
-patterns: [Trustworthy ML, Uncertainty (conformal), Fairness audit, RAG / GraphRAG, LLM agent simulation, Reinforcement learning, Local-first (CPU)]
+patterns: [Trustworthy ML, Uncertainty (conformal), Fairness audit, Hybrid RAG, LLM agent simulation, Reinforcement learning, Local-first (CPU)]
 stack: [DistilCamemBERT, TF-IDF, conformal prediction, SHAP, spaCy, CamemBERT-NER, faster-whisper, openSMILE, BM25, Ollama, Qwen 2.5, Q-learning, PPO, Streamlit]
 glance:
   - k: Problem
