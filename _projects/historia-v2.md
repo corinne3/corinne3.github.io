@@ -16,9 +16,9 @@ glance:
   - k: Key decisions
     v: Same graph for local and API models (one config file). Code checks cap the reviewer's scores. Langfuse Cloud instead of self-hosted on 8 GB.
   - k: Results
-    v: "5 local chapters: 0 crash, 44 min and €0 per chapter. The 3B reviewer passed 80 %; 0 % reached the target length."
+    v: "6 local chapters: 0 crash, about 40 min and €0 per chapter. On the first 5, the 3B reviewer passed 80 %; none reached the target length."
   - k: Weak spot
-    v: 5 chapters of one hero. The API profile and the same-judge comparison were not run.
+    v: 6 chapters of one hero. The API profile and the same-judge comparison were not run.
   - k: Next
     v: Run the API profile on the same 24 requests, re-score all chapters with one judge.
 ---
@@ -64,13 +64,14 @@ flowchart LR
 
 ## Results
 
-Intel Core i5-1155G7, 8 GB of RAM, no GPU. 5 chapters of the evaluation set (CP level).
+Intel Core i5-1155G7, 8 GB of RAM, no GPU. The first 5 chapters of the evaluation set (CP level); a 6th, run after the length check was added, passed at 4.12/5 in 28 minutes.
 
 | Crashed | Passed by the local reviewer | At the target length | Rounds | Minutes per chapter | Cost |
 | --- | --- | --- | --- | --- | --- |
 | 0 % | 80 % | 0 % | 1.4 | 44 | €0 |
 
 For reference, v1 on APIs: 12 minutes and €1.45 per chapter, images included, on one chapter.
+About 40 minutes is fine for a letter sent once a week and written overnight; it would not be for a chat.
 
 ## Trade-offs
 
@@ -81,11 +82,10 @@ For reference, v1 on APIs: 12 minutes and €1.45 per chapter, images included, 
 | Code checks cap the reviewer | Trust the LLM judge | The 3B reviewer gave 5/5 everywhere to a chapter with four visible faults. |
 | Langfuse Cloud (free tier) | Self-hosted Langfuse | Self-hosting needs about 16 GB; the laptop has 8, mostly used. |
 | Review-only model unloaded after each call | Keep both models loaded | Two models in 8 GB swapped to disk: 2.7 → 0.2 tokens per second. |
-| LlamaIndex, CrewAI not used | Use every framework | No retrieval step; a fixed, auditable order of steps fits a graph better than agent chat. |
 
 ## Limits
 
-- 5 chapters of one hero and one grade: no statistics.
+- 6 chapters of one hero and one grade: no statistics.
 - The API profile and the same-judge re-scoring are written but were not run.
 - No illustrations in v2.
 - Local generation: about 2 to 3 tokens per second on this CPU.
@@ -95,4 +95,4 @@ For reference, v1 on APIs: 12 minutes and €1.45 per chapter, images included, 
 - LangGraph for state, loops and human-in-the-loop; LangChain for one model interface with fallbacks; Langfuse for traces and scores.
 - A small model should not judge what code can measure.
 - On a small laptop, memory decides the speed, not the processor.
-- Results stated with their limits: 5 chapters, one profile.
+- Results stated with their limits: 6 chapters, local profile only.
