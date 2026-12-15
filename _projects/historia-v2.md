@@ -45,6 +45,11 @@ flowchart LR
 - **Code checks** run before the reviewer: length, repeated sentences, grouped illustrations, unknown names. Each fault caps the matching score.
 - **Langfuse** traces every call (tokens, latency, cost) and stores the evaluation scores.
 
+<figure>
+  <video controls muted playsinline preload="none" width="540" poster="{{ '/assets/img/historia-v2/poster.png' | relative_url }}" src="{{ '/assets/video/historia-v2.mp4' | relative_url }}"></video>
+  <figcaption>The project in 55 seconds (no sound, captions in the video).</figcaption>
+</figure>
+
 ## Tech stack
 
 | Layer | Tools |
