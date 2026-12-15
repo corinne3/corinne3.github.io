@@ -20,7 +20,7 @@ glance:
   - k: Weak spot
     v: Measured on one chapter only. No eval set yet, so the real failure rate is unknown.
   - k: Next
-    v: Eval set of ~100 chapters, tracing, text-model fallback, parallel images.
+    v: "Done in Historia v2: LangGraph, Langfuse tracing, fallbacks, an eval set, local models."
 ---
 
 ## Context
@@ -126,6 +126,8 @@ What I would change to run this for thousands of children:
 - **Manulex is non-commercial.** It would need to be replaced, for example with Lexique 3.83.
 
 ## Next steps
+
+[Historia v2](../historia-v2/) rebuilds the text agents with LangGraph, LangChain and Langfuse, on local models.
 
 - An eval set of about 100 chapters, to measure the real failure rate.
 - Tracing on every agent call.
