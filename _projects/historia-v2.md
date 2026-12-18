@@ -5,6 +5,7 @@ context: 'Personal follow-up of the Historia hackathon project'
 date: 2026-12-15
 team: Solo
 repo: https://github.com/corinne3/historia-v2
+linkedin: https://lnkd.in/p/evARPRUF
 arch: [agents, grounded, eval, human, local]
 patterns: [Multi-agent workflow, LLM-as-judge, Human in the loop, Local-first (CPU), Cost tracking]
 stack: [Python 3.12, LangGraph, LangChain, Langfuse, Ollama, Qwen3 4B, Llama 3.2 3B, Pydantic, SQLite, Docker, uv, pytest]
